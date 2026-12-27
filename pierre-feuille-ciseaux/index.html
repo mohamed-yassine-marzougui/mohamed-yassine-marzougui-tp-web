@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jouez contre l’ordinateur, premier à 5 points.">
+  <title>Pierre – Feuille – Ciseaux</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<main class="application">
+    <a class="retour" href="../index.html">← Tous les projets</a>
+    <h1>Pierre · Feuille · Ciseaux</h1>
+    <p>Le premier à 5 points gagne la partie.</p>
+    <section class="scores" aria-label="Scores">
+      <p class="carte">Vous<strong id="score-joueur">0</strong></p>
+      <p class="carte">Ordinateur<strong id="score-ordi">0</strong></p>
+    </section>
+    <section class="carte arene">
+      <p id="duel" aria-hidden="true">❔ vs ❔</p>
+      <p id="resultat" role="status">Choisissez votre coup.</p>
+    </section>
+    <section class="boutons" aria-label="Vos choix">
+      <button type="button" class="choix" data-choix="pierre"><span aria-hidden="true">✊</span>Pierre</button>
+      <button type="button" class="choix" data-choix="feuille"><span aria-hidden="true">✋</span>Feuille</button>
+      <button type="button" class="choix" data-choix="ciseaux"><span aria-hidden="true">✌️</span>Ciseaux</button>
+    </section>
+    <button type="button" class="secondaire" id="rejouer">↺ Réinitialiser</button>
+    <section>
+      <h2>Historique</h2>
+      <ol id="historique" reversed></ol>
+    </section>
+  </main>
+</body>
+</html>
