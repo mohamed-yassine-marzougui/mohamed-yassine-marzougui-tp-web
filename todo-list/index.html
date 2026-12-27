@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Application de gestion de tâches avec sauvegarde locale.">
+  <title>Ma liste de tâches</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<main class="application">
+    <a class="retour" href="../index.html">← Tous les projets</a>
+    <header>
+      <h1>Mes tâches</h1>
+      <p id="compteur" role="status"></p>
+      <progress id="progression" max="1" value="0" aria-label="Part des tâches terminées"></progress>
+    </header>
+    <section class="carte panneau">
+      <form id="formulaire" novalidate>
+        <label for="nouvelle">Nouvelle tâche</label>
+        <div class="saisie">
+          <input type="text" id="nouvelle" maxlength="120" placeholder="Ex. : réviser JavaScript" autocomplete="off" aria-describedby="erreur">
+          <button type="submit">Ajouter</button>
+        </div>
+        <p class="erreur" id="erreur" aria-live="polite"></p>
+      </form>
+      <nav class="filtres" aria-label="Filtrer les tâches">
+        <button type="button" data-filtre="toutes" aria-pressed="true">Toutes</button>
+        <button type="button" data-filtre="actives" aria-pressed="false">Actives</button>
+        <button type="button" data-filtre="terminees" aria-pressed="false">Terminées</button>
+      </nav>
+      <ul id="liste"></ul>
+      <p id="vide">Rien à afficher pour le moment 🎉</p>
+      <button type="button" class="secondaire" id="nettoyer">Supprimer les terminées</button>
+    </section>
+    <p class="aide">Double-cliquez sur une tâche ou utilisez ✏️ pour la modifier.</p>
+  </main>
+</body>
+</html>
