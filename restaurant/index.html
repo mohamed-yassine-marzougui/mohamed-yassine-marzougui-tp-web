@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dar Yasmine, restaurant imaginaire : carte et réservation.">
+  <title>Dar Yasmine – Restaurant tunisien</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<header class="barre">
+    <a class="logo" href="#accueil">Dar Yasmine</a>
+    <button type="button" id="hamburger" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+    <nav id="menu" aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a>
+      <a href="#carte">La carte</a>
+      <a href="#apropos">À propos</a>
+      <a href="#reservation">Réserver</a>
+      <a href="../index.html">Tous les projets</a>
+    </nav>
+  </header>
+  <main>
+    <section id="accueil" class="banniere">
+      <div class="conteneur">
+        <h1>La cuisine tunisienne, comme à la maison</h1>
+        <p>Des plats généreux, préparés chaque jour.</p>
+        <a class="bouton" href="#reservation">Réserver une table</a>
+        <a class="bouton clair" href="#carte">Voir la carte</a>
+      </div>
+    </section>
+    <section id="carte" class="conteneur">
+      <h2>La carte</h2>
+      <div class="grille">
+        <article class="carte plat">
+          <img src="images/couscous.svg" alt="Illustration : Couscous au poisson" width="400" height="260">
+          <div class="plat-texte">
+            <h3>Couscous au poisson</h3>
+            <p>Semoule fine, poisson du jour et légumes.</p>
+            <p class="prix">28 TND</p>
+          </div>
+        </article>
+        <article class="carte plat">
+          <img src="images/brik.svg" alt="Illustration : Brik à l’œuf" width="400" height="260">
+          <div class="plat-texte">
+            <h3>Brik à l’œuf</h3>
+            <p>Feuille croustillante, œuf, thon et câpres.</p>
+            <p class="prix">7 TND</p>
+          </div>
+        </article>
+        <article class="carte plat">
+          <img src="images/mechouia.svg" alt="Illustration : Salade méchouia" width="400" height="260">
+          <div class="plat-texte">
+            <h3>Salade méchouia</h3>
+            <p>Poivrons et tomates grillés, huile d’olive.</p>
+            <p class="prix">9 TND</p>
+          </div>
+        </article>
+        <article class="carte plat">
+          <img src="images/ojja.svg" alt="Illustration : Ojja merguez" width="400" height="260">
+          <div class="plat-texte">
+            <h3>Ojja merguez</h3>
+            <p>Sauce tomate épicée, merguez et œufs.</p>
+            <p class="prix">16 TND</p>
+          </div>
+        </article>
+        <article class="carte plat">
+          <img src="images/makroudh.svg" alt="Illustration : Makroudh" width="400" height="260">
+          <div class="plat-texte">
+            <h3>Makroudh</h3>
+            <p>Semoule, dattes et miel.</p>
+            <p class="prix">8 TND</p>
+          </div>
+        </article>
+        <article class="carte plat">
+          <img src="images/the.svg" alt="Illustration : Thé à la menthe" width="400" height="260">
+          <div class="plat-texte">
+            <h3>Thé à la menthe</h3>
+            <p>Servi avec des pignons.</p>
+            <p class="prix">5 TND</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="apropos" class="conteneur">
+      <h2>À propos</h2>
+      <p>Dar Yasmine est un restaurant imaginaire, créé pour ce projet. Son idée : une table simple
+        et chaleureuse autour des recettes tunisiennes.</p>
+    </section>
+    <section id="reservation" class="conteneur">
+      <h2>Réservation</h2>
+      <form id="formulaire" class="carte" novalidate>
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" autocomplete="name" required aria-describedby="erreur-nom">
+        <p class="erreur" id="erreur-nom" aria-live="polite"></p>
+        <label for="date">Date</label>
+        <input type="date" id="date" required aria-describedby="erreur-date">
+        <p class="erreur" id="erreur-date" aria-live="polite"></p>
+        <label for="personnes">Nombre de personnes (1 à 12)</label>
+        <input type="number" id="personnes" min="1" max="12" required aria-describedby="erreur-personnes">
+        <p class="erreur" id="erreur-personnes" aria-live="polite"></p>
+        <button type="submit">Réserver</button>
+        <p id="confirmation" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="pied">
+    <p><strong>Horaires :</strong> mardi à dimanche, 12 h – 15 h et 19 h – 23 h</p>
+    <p><strong>Contact :</strong> La Manouba · +216 00 000 000 (numéro fictif)</p>
+  </footer>
+</body>
+</html>
