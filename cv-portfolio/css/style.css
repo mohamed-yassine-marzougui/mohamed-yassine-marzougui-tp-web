@@ -1,0 +1,197 @@
+/* Couleurs du thème clair */
+:root {
+  --fond: #f4f6fb;
+  --surface: #ffffff;
+  --texte: #172033;
+  --accent: #1d4ed8;
+  --sur-accent: #ffffff;
+  --bordure: #d5dbe8;
+  --erreur: #b91c1c;
+}
+
+/* Couleurs du thème sombre */
+.sombre {
+  --fond: #0f1522;
+  --surface: #192235;
+  --texte: #e8edf7;
+  --accent: #8ab4ff;
+  --sur-accent: #0f1522;
+  --bordure: #313d57;
+  --erreur: #fca5a5;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+a { color: var(--accent); }
+
+.conteneur {
+  width: min(100% - 2rem, 62rem);
+  margin-inline: auto;
+}
+
+.accueil { padding-block: 3rem; }
+
+.barre {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--bordure);
+}
+
+.barre ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: var(--accent);
+  color: var(--sur-accent);
+  font: inherit;
+  cursor: pointer;
+}
+
+.entete {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding-block: 3rem 1rem;
+}
+
+.entete img { border-radius: 50%; }
+
+h1 { margin: 0; line-height: 1.2; }
+
+.titre-poste {
+  margin-top: 0.25rem;
+  color: var(--accent);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+section { padding-top: 2rem; scroll-margin-top: 6rem; }
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+}
+
+.carte {
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--bordure);
+  border-radius: 0.75rem;
+}
+
+.carte h3 { margin-top: 0; }
+
+.etiquettes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.etiquettes li,
+.statut {
+  padding: 0.1rem 0.75rem;
+  border: 1px solid var(--accent);
+  border-radius: 2rem;
+  font-size: 0.875rem;
+}
+
+.statut { display: inline-block; margin-bottom: 0.75rem; }
+
+.etapes { padding-left: 1.25rem; }
+
+/* Animation d'apparition, activée seulement si JavaScript fonctionne */
+.apparition.masque { opacity: 0; transform: translateY(1.5rem); }
+
+.apparition { transition: opacity 0.5s, transform 0.5s; }
+
+form { display: flex; flex-direction: column; }
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid var(--bordure);
+  border-radius: 0.5rem;
+  background: var(--fond);
+  color: var(--texte);
+  font: inherit;
+}
+
+[aria-invalid="true"] { border-color: var(--erreur); }
+
+.erreur {
+  min-height: 1.6em;
+  margin: 0;
+  color: var(--erreur);
+  font-size: 0.875rem;
+}
+
+footer { padding: 2rem 1rem 5rem; text-align: center; }
+
+#retour-haut {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 2rem;
+  background: var(--accent);
+  color: var(--sur-accent);
+  text-decoration: none;
+}
+
+#retour-haut.cache { display: none; }
+
+@media (max-width: 40rem) {
+  .barre { position: static; }
+  .entete { flex-direction: column; text-align: center; }
+  section { scroll-margin-top: 1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .apparition { transition: none; }
+}
+
+/* Nouveau style : en-tête, cartes et boutons */
+.entete { margin-top: 1.5rem; padding: 2.5rem; border-radius: 1.5rem; background: linear-gradient(135deg, #1e3a8a, #4f46e5); color: #ffffff; }
+.entete img { flex: none; border: 5px solid #ffffff; object-fit: cover; }
+.titre-poste { color: #dbe4ff; }
+.bouton { display: inline-block; margin: 0.25rem; padding: 0.6rem 1.25rem; border: 2px solid #ffffff; border-radius: 0.8rem; background: #ffffff; color: #1e3a8a; font-weight: 600; text-decoration: none; }
+.secondaire { background: transparent; color: #ffffff; }
+.barre a { font-weight: 600; text-decoration: none; }
+.carte { border-radius: 1.25rem; box-shadow: 0 10px 30px rgb(20 30 60 / 8%); }
+.carte:hover { border-color: var(--accent); }
+h2 { font-size: 1.75rem; }
+.liens { padding: 0; list-style: none; }
+.liens a { display: block; font-weight: 600; text-decoration: none; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
