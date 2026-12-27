@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Convertir des longueurs, masses, températures et devises.">
+  <title>Convertisseur d’unités et de devises</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<main class="application">
+    <a class="retour" href="../index.html">← Tous les projets</a>
+    <h1>Convertisseur</h1>
+    <section class="carte panneau">
+      <form id="formulaire" novalidate>
+        <label for="categorie">Catégorie</label>
+        <select id="categorie">
+          <option value="longueur">📏 Longueur</option>
+          <option value="masse">⚖️ Masse</option>
+          <option value="temperature">🌡️ Température</option>
+          <option value="devise">💱 Devises</option>
+        </select>
+        <label for="valeur">Valeur à convertir</label>
+        <input type="text" id="valeur" inputmode="decimal" value="1" aria-describedby="erreur">
+        <p class="erreur" id="erreur" aria-live="polite"></p>
+        <div class="unites">
+          <div>
+            <label for="depart">De</label>
+            <select id="depart"></select>
+          </div>
+          <button type="button" id="inverser" aria-label="Inverser les deux unités">⇄</button>
+          <div>
+            <label for="arrivee">Vers</label>
+            <select id="arrivee"></select>
+          </div>
+        </div>
+      </form>
+      <output id="resultat" for="valeur depart arrivee"></output>
+      <p id="note">Taux d’exemple, à mettre à jour : ils ne sont pas en temps réel.</p>
+    </section>
+  </main>
+</body>
+</html>
